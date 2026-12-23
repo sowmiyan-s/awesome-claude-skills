@@ -6,6 +6,7 @@ This category is dedicated to workstation mastery, keyboard-first navigation, sh
 
 * [Tech Lifehacks & Workflow Automation Wizard (workflow-automation-lifehacks.md)](workflow-automation-lifehacks.md) - Supercharge daily computing with shell aliases, keyboard-first window management, browser automation, and modern CLI terminal replacements.
 * [Developer Productivity Hacks & Git Rescue (developer-productivity-hacks.md)](developer-productivity-hacks.md) - High-velocity developer shortcuts, emergency `git reflog` & `worktree` workflows, Docker layer caching, and terminal API benchmarking.
+* [Health Vietnam Clinical Reference & MCP (health-vietnam-clinical-reference.md)](health-vietnam-clinical-reference.md) - Zero-auth, Zero-PHI clinical reference workflow connecting 60 browser-private medical calculators, 52 health quiz methodologies, and 134,700+ Vietnam medical & BHYT facilities via [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) (educational reference only).
 
 ## How to Add a Skill Here
 
