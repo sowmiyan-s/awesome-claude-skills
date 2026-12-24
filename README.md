@@ -41,6 +41,7 @@ A curated collection of custom instructions, prompts, and skills to supercharge 
 ### ⚡ [Tech Lifehacks & Productivity](tech-lifehacks/README.md)
 - [Tech Lifehacks & Workflow Automation Wizard](tech-lifehacks/workflow-automation-lifehacks.md) - Supercharge daily computing with shell aliases, keyboard-first window management, browser automation, and modern CLI terminal replacements.
 - [Developer Productivity Hacks & Git Rescue](tech-lifehacks/developer-productivity-hacks.md) - High-velocity developer shortcuts, emergency `git reflog` & `worktree` workflows, Docker layer caching, and terminal API benchmarking.
+- [Health Vietnam Clinical Reference & MCP](tech-lifehacks/health-vietnam-clinical-reference.md) - Zero-auth, Zero-PHI clinical reference workflow connecting 60 browser-private medical calculators, 52 health quiz methodologies, and 134,700+ Vietnam medical & BHYT facilities via [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) (educational reference only).
 
 ### 📈 [Business & Productivity](business-productivity/README.md)
 - [Product Manager & PRD Architect](business-productivity/product-manager-prd.md) - Turn ideas into comprehensive Product Requirement Documents (PRDs), user journeys, and Gherkin acceptance criteria.
