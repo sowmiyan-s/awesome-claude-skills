@@ -46,6 +46,7 @@ A curated collection of custom instructions, prompts, and skills to supercharge 
 ### 📈 [Business & Productivity](business-productivity/README.md)
 - [Product Manager & PRD Architect](business-productivity/product-manager-prd.md) - Turn ideas into comprehensive Product Requirement Documents (PRDs), user journeys, and Gherkin acceptance criteria.
 - [Startup Growth & Business Model Strategist](business-productivity/startup-growth-strategist.md) - SaaS financial modeling (CAC, LTV, NRR, Payback), pricing tier psychology, TAM/SAM/SOM market sizing, and viral growth loops.
+- [Tenderline.uk UK Public Procurement Skills](https://github.com/vividanalyticsuk/tenderline-ai-integrations/tree/main/tenderline/skills) - 4 MIT skills (`find-tenders`, `bid-no-bid`, `buyer-research`, `win-analysis`) paired with the hosted UK public procurement MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1, [setup guide](https://tenderline.uk/ai-assistant)). *By [@vividanalyticsuk](https://github.com/vividanalyticsuk)*
 
 ---
 
